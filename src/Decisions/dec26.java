@@ -2,7 +2,7 @@ package Decisions;
 
 public class dec26 {
 	public static void main(String[] args) {
-		add(10,20);//CTE
+		add(10.0,20);//CTE
 		
 	}
 	public static void add(int a, double b) {
